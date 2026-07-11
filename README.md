@@ -77,7 +77,7 @@ I can also build backend infrastructure: designing databases and building secure
 ---
 
 ```mermaid
-graph LR
+graph TD
     subgraph Presentation [Presentation Layer]
         UI[Compose UI Layouts]
         VM[ViewModels / UI State]
