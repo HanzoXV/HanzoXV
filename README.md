@@ -138,6 +138,7 @@ Here is a glance at what I am building and what I can demonstrate:
 
 * **Multi-Tenant Campus Management System** *(Active Development)*: Architecting an enterprise platform serving multiple institutional tenants, complete with role-based access control, grade tracking, and administrative controls.
 * **Cargo Connect**: Built an end-to-end full-stack logistics management ecosystem featuring real-time location mapping, API integrations, and robust SQL data modeling.
+* **HS-Terrain**: Developed a Unity 3D engine for procedural 3D terrain generation using C#, optimized mesh data structures, and procedural math algorithms.
 
 If you are evaluating my background for mobile engineering, full-stack, or system roles and would like **read/review access to selected private repositories**, please reach out directly:
 
