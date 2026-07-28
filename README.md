@@ -11,10 +11,12 @@
   </a>
 </p>
 
+> **Are you a recruiter or a hiring manager?** Scroll to the bottom section for repo access and current production work.
+
 ---
 
 ## What I Do
-I build Android apps using Jetpack Compose. This includes reactive UI, app state management, and type-safe navigation.
+I build production-ready Android apps using modern Jetpack Compose, state management, and type-safe architecture, backed by custom full-stack infrastructure.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -26,38 +28,38 @@ I build Android apps using Jetpack Compose. This includes reactive UI, app state
 ### Main Skills
 
 * <p align="left"><img src="https://img.shields.io/badge/Architecture-MVVM%20%2F%20Clean-339933?style=for-the-badge" alt="Architecture" /></p>
-  I build apps with clear separation between UI, domain, and data layers, so the code stays easy to maintain and test.
+  I build apps with clear separation between UI, domain, and data layers, ensuring scalable, testable, and maintainable codebases.
 
 * <p align="left"><img src="https://img.shields.io/badge/State-StateFlow%20%2F%20ViewModels-339933?style=for-the-badge" alt="State Flow" /></p>
-  I manage UI state with flows so Compose screens update smoothly and predictably.
+  I structure dynamic UI state with StateFlow and ViewModels so Compose screens react predictably without unnecessary recomputations.
 
 * <p align="left"><img src="https://img.shields.io/badge/Navigation-Type--Safe%20NavHost-339933?style=for-the-badge" alt="Navigation" /></p>
-  I set up type-safe navigation graphs and pass data between screens using Compose Navigation.
+  I set up strictly typed navigation graphs and safe argument passing between Compose routes.
 
 * <p align="left"><img src="https://img.shields.io/badge/Maps-OpenStreetMap%20%7C%20MapLibre-339933?style=for-the-badge&logo=openstreetmap&logoColor=white" alt="Maps" /></p>
-  I add maps, location tracking, and custom map layers to mobile apps.
+  I integrate spatial mapping, real-time location tracking, and custom tile layers into mobile workflows.
 
 * <p align="left"><img src="https://img.shields.io/badge/AI-Custom%20LLM%20Tools-339933?style=for-the-badge&logo=openai&logoColor=white" alt="AI Integration" /></p>
-  I connect mobile apps to LLM APIs for smart features like real-time evaluation and intelligent tools.
+  I hook up mobile clients to LLM APIs for smart, context-aware features and automated evaluations.
 
 ---
 
 ## Featured Projects
 
 ### Cargo Connect
-A logistics and freight-tracking app for real-time shipment monitoring.
-* **Frontend:** Android app built with **Kotlin**, **Jetpack Compose**, and **OpenStreetMap** for map views and route tracking.
-* **Backend:** Talks to an **ASP.NET Core** API through **Retrofit**, backed by **Microsoft SQL Server**.
+A full-stack logistics and freight-tracking platform engineered for real-time shipment monitoring and fleet management.
+* **Frontend:** Built with **Kotlin**, **Jetpack Compose**, and **OpenStreetMap** for live route mapping.
+* **Backend:** Secured RESTful services using **ASP.NET Core** API, backed by **Microsoft SQL Server**.
 
 ### HS-Terrain
-An open-source **Unity procedural generation engine** for real-time terrain.
-* Written in **C#**, it generates large randomized 3D landscapes efficiently.
-* Focused on clean math, optimized mesh structure, and efficient geometry.
+An open-source **Unity procedural generation engine** built for real-time terrain generation.
+* Written in **C#**, producing fast, randomized 3D environments on the fly.
+* Optimized mesh structures, procedural noise algorithms, and custom geometry shaders.
 
 ---
 
 ## Beyond the Frontend
-I can also build backend infrastructure: designing databases and building secure REST APIs to power my apps.
+I bridge the gap between client and server by designing relational databases and building secure RESTful APIs to back mobile clients.
 
 <p align="left">
   <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=.net&logoColor=white" alt=".NET Core" />
@@ -75,6 +77,8 @@ I can also build backend infrastructure: designing databases and building secure
 </p>
 
 ---
+
+### System Architecture Flow
 
 ```mermaid
 graph TD
@@ -124,4 +128,24 @@ graph TD
     style Domain fill:none,stroke:#339933,stroke-width:1px;
     style Data fill:none,stroke:#339933,stroke-width:1px;
     style Backend fill:none,stroke:#555,stroke-width:1px;
+
 ```
+## For Recruiters & Hiring Managers
+
+To protect IP, **my primary software repositories are set to private**. 
+
+Here is a glance at what I am building and what I can demonstrate:
+
+* **Multi-Tenant Campus Management System** *(Active Development)*: Architecting an enterprise platform serving multiple institutional tenants, complete with role-based access control, grade tracking, and administrative controls.
+* **Cargo Connect**: Built an end-to-end full-stack logistics management ecosystem featuring real-time location mapping, API integrations, and robust SQL data modeling.
+
+If you are evaluating my background for mobile engineering, full-stack, or system roles and would like **read/review access to selected private repositories**, please reach out directly:
+
+<p align="left">
+  <a href="mailto:muhammadmohsinxv@gmail.com?subject=Code%20Review%20Access%20Request">
+    <img src="https://img.shields.io/badge/Request%20Repo%20Access-muhammadmohsinxv%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Request Repo Access" />
+  </a>
+  <a href="https://www.linkedin.com/in/mohsin-saeed-xv">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-MOHSIN__SAEED__XV-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
